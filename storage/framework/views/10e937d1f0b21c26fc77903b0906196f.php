@@ -1,0 +1,1 @@
+<?php echo $templateContent; ?><?php /**PATH /home/bulkmail/public_html/resources/views/emails/sendmail.blade.php ENDPATH**/ ?>
